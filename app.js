@@ -28,7 +28,7 @@ app.post('/estudiantes', (req, res)=>{
 app.delete('/estudiantes:id', (req,res)=>{
     const id = parseInt(req.params.id);
     estudiantes = estudiantes.filter(e => e.id !== id);
-    res.json({mensaje: "Estudiante Eliminado"});
+    res.json({mensaje: "Estudiante eliminado"});
 });
 
 const PORT = 3000;
